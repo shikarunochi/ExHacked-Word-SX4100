@@ -1,9 +1,8 @@
 # EX-word XD-SX4100（DY897）Linux インストールガイド
 
-カシオの電子辞書 EX-word XD-SX4100 で Linux を起動したい方へ向けた手順書です。
+[ExHacked-Word](https://github.com/RPbeee/ExHacked-Word)を
+カシオの電子辞書 EX-word XD-SX4100 にインストールして Linux を起動したい方へ向けた手順書です。
 対象機種の確認から、SD カードイメージの用意、初回起動、日常の使い方まで、順に案内します。
-
-ここでは、手元の XD-SX4100 で確認した現在の完成形だけを扱います。
 
 ## 0. はじめに
 
@@ -43,7 +42,7 @@
 - 作者による解説記事（Zenn）: https://zenn.dev/rpbeee/articles/ff21403eb4a2e0
   - ライセンスは MIT です。完成済みバイナリの配布はありませんので、自分でビルドする必要があります。
     このガイドでは、インストールする方が Muse の使用者であることを前提にして、
-    Muse 指示文一式 `EXword_DY897_Muse_Instructions.zip` の指示文を
+    Muse 指示文一式  [EXword_DY897_Muse_Instructions.zip](/scripts/EXword_DY897_Muse_Instructions.zip)  の指示文を
     Muse へ渡し、生成してもらう方法で案内します。
   - 実機確認機種は XD-SX4810WE（内部名 DY890）です。元記事のXD-SX4100
     （DY897）ではありません。
@@ -96,7 +95,7 @@ TEST MENU への入り方は次のとおりです。
 入らない場合は、戻るキーとページ送り上キーを押しながら電源ボタンを
 5 秒間押し、以後は同じ入力をする方法もあります。
 
-手順 3 のポップアップで、次の表示を確認できます。
+手順 3 のポップアップ、または TEST MENUの VERSION で、次の表示を確認できます。
 
 - MODEL NO.（確認済みの個体では DY897 Rev.B）
 - KEY（確認済みの個体では QW）
@@ -104,8 +103,7 @@ TEST MENU への入り方は次のとおりです。
 - WLAN（確認済みの個体では SUPPORTED）
 - BIOS、OS、APL、DATA1 の各バージョンとビルド日時
 
-MODEL NO. が DY897 であれば対象です。ポップアップは短時間で消えますので、
-読み取れない場合は手順を繰り返してください。
+MODEL NO. が DY897 であれば対象です。
 
 あわせて、TEST MENU の項目の 16 番目に「OS UPDATE」があることを
 確認してください。OS UPDATE がない場合は、この方式では起動できません。
@@ -125,7 +123,7 @@ TEST MENU の項目と注意は第 3 章を参照してください。
 - Muse
   - 完成済みイメージの配布はありません。ブートローダ、カーネル、DTB、
     SD カードイメージは、Muse 指示文一式
-    `EXword_DY897_Muse_Instructions.zip` の指示文を番号順に
+    [EXword_DY897_Muse_Instructions.zip](/scripts/EXword_DY897_Muse_Instructions.zip) の指示文を番号順に
     Muse へ渡して生成します。
   - 指示文の渡し方と生成物の受け取り方は、同梱の `README.md` を
     参照してください。
@@ -154,7 +152,7 @@ TEST MENU への入り方と、辞書画面へ戻る方法は 1.2 を参照し�
 
 手元の個体では、次の項目が表示されました。
 
-<img src="images/testmode.jpg" width="800">
+<img src="images/testmode.jpg" width="600">
 
 1. MANUAL CHECK
 2. ARM PATTERN MANUAL CHECK
@@ -182,7 +180,7 @@ TEST MENU への入り方と、辞書画面へ戻る方法は 1.2 を参照し�
 
 ### 4.1 イメージの構成
 
-Muse 指示文一式 `EXword_DY897_Muse_Instructions.zip` の指示で
+[Muse 指示文一式](/scripts/EXword_DY897_Muse_Instructions.zip) の指示で
 生成するイメージは全体 8GiB で、次の 2 パーティション構成です。
 指示文の渡し方は同梱の `README.md` を参照してください。
 root の初期パスワードは、03 の指示文へ自分で書いて指定します。
@@ -1377,6 +1375,7 @@ reboot の動作は、まだ確認していません。
 - ExHacked-Word: https://github.com/RPbeee/ExHacked-Word
 - 作者記事: https://zenn.dev/rpbeee/articles/ff21403eb4a2e0
 - Brain Wiki「EX-word」: https://brain.fandom.com/ja/wiki/EX-word
-- バージョン変更履歴: `EXword_DY897_Changelog.md`
+- バージョン変更履歴:[EXword_DY897_Changelog.md](EXword_DY897_Changelog.md)
+
 
 以上です。
