@@ -44,8 +44,6 @@
     このガイドでは、インストールする方が Muse の使用者であることを前提にして、
     Muse 指示文一式  [EXword_DY897_Muse_Instructions.zip](/scripts/EXword_DY897_Muse_Instructions.zip)  の指示文を
     Muse へ渡し、生成してもらう方法で案内します。
-  - 実機確認機種は XD-SX4810WE（内部名 DY890）です。元記事のXD-SX4100
-    （DY897）ではありません。
 
 - Brain Wiki「EX-word」: https://brain.fandom.com/ja/wiki/EX-word
   - Linux 起動はハードウェア依存が強く、類似機種でも非互換な場合があるため、
