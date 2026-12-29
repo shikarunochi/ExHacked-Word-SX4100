@@ -17,6 +17,10 @@
 - 軽量ブラウザと日本語フォントが使えます。
 - 電源付き USB ハブ経由で、USB キーボードと USB マウスが使えます。
 
+<img src="https://pbs.twimg.com/media/HaTjGqBbAAAImcv?format=jpg&name=large" width="400"> <img src="https://pbs.twimg.com/media/HaWF03zasAA-JSD?format=jpg&name=large" width="400">
+<img src="https://pbs.twimg.com/media/Halfe_yaoAAdAqG?format=jpg&name=large" width="400">
+<img src="https://pbs.twimg.com/media/HajZXglbgAA4KHa?format=jpg&name=large" width="400">
+
 ### 0.2 前提
 
 - Linuxで使用するのは microSD カードの中身だけです。本体内蔵メモリ（eMMC）には
@@ -149,6 +153,8 @@ TEST MENU への入り方と、辞書画面へ戻る方法は 1.2 を参照し�
 ### 3.1 TEST MENU の項目
 
 手元の個体では、次の項目が表示されました。
+
+<img src="images/testmode.jpg" width="800">
 
 1. MANUAL CHECK
 2. ARM PATTERN MANUAL CHECK
@@ -597,6 +603,10 @@ Fn+C、Fn+V、Fn+B、Fn+N、Fn+M、Fn+SPACE は変換表にないため、Fn を
 変化せず、C、V、B、N、M、スペースとして入力されます。Fn+C/V/B/N/M/SPACE
 への F7 から F12 の割り当ては入れていません。F8 から F12 は、液晶右横の
 タッチキーへ割り当てています（第 9.5 節）。
+
+覚えられないので、4mmのテプラでキーボードに記号を追加しました。
+<img srd="https://pbs.twimg.com/media/HadUxsQacAA3R5D?format=jpg&name=large" width="600">
+
 
 ### 9.3 よく使う入力
 
