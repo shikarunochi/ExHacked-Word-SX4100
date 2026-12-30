@@ -601,7 +601,7 @@ Fn+C、Fn+V、Fn+B、Fn+N、Fn+M、Fn+SPACE は変換表にないため、Fn を
 タッチキーへ割り当てています（第 9.5 節）。
 
 覚えられないので、4mmのテプラでキーボードに記号を追加しました。
-<img srd="https://pbs.twimg.com/media/HadUxsQacAA3R5D?format=jpg&name=large" width="600">
+<img src="https://pbs.twimg.com/media/HadUxsQacAA3R5D?format=jpg&name=large" width="600">
 
 
 ### 9.3 よく使う入力
